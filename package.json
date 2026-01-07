@@ -1,0 +1,14 @@
+{
+  "name": "psd-automation",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node api/server.js",
+    "worker": "node queue/worker.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "bullmq": "^5.10.0",
+    "ioredis": "^5.4.1"
+  }
+}
